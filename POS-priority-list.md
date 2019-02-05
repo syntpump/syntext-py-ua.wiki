@@ -1,9 +1,8 @@
-# Priority lists
 **Priority list** is a list which represents dominating of one POS over another. That means that even though some token can be interpreted as a different part of speech depends on context some POS occurs more frequently.
 
 Of course, these lists can break rare contexts, but that is the cost you pay.
 
-## JSON declaring
+# JSON declaring
 When you run your recognizer and it supports priority list, you can pass it with the following manner:
 ```json
 {
@@ -19,7 +18,7 @@ That means that every token with `A` XPOS occurring in the text will be modified
 1. Only `xpos` and `upos` properties of the token can be changed.
 2. Modifying will be made only when both of "before modifying" and "after modifying" xpos-upos pairs exist in db response. That guarantee that only tokens which really can be both of POS will be modified.
 
-## List for ukrainian
+# List for ukrainian
 Here the good list of priority for ukrainian. It will supply in the future.
 ```json
 {
@@ -40,7 +39,7 @@ Explanation of why it works so:
 | Q | CCONJ Ccs | `та`, `і` | These words appear to be particles in some context, but more often they are conjunctions. |
 | Y | ADP Spsl | `у` | That can be letter of abbreviation, but that is also adpositions. |
 
-## Declare using Contextual19
+# Declare using Contextual19
 You can declare priority list using this techique:
 ```
 if
