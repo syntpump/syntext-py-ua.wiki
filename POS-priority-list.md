@@ -29,6 +29,10 @@ Here the good list of priority for ukrainian. It will supply in the future.
 	"Y": {
 		"xpos": "Spsl",
 		"upos": "ADP"
+	},
+	"Q": {
+		"xpos": "Spsl",
+		"upos": "ADP"
 	}
 }
 ```
