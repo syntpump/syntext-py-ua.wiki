@@ -38,6 +38,7 @@ Explanation of why it works so:
 | --- | --- | --- | --- |
 | Q | CCONJ Ccs | `та`, `і` | These words appear to be particles in some context, but more often they are conjunctions. |
 | Y | ADP Spsl | `у` | That can be letter of abbreviation, but that is also adpositions. |
+| Q | ADP Spsl | `на` |  |
 
 # Declare using Contextual19
 You can declare priority list using this techique:
