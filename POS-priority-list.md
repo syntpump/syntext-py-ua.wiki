@@ -5,14 +5,20 @@ Of course, these lists can break rare contexts, but that is the cost you pay.
 # JSON declaring
 When you run your recognizer and it supports priority list, you can pass it with the following manner:
 ```json
-{
-	"A": {
-		"property1": "value1",
-		"property2": "value2"
+[
+	{
+		"__what": {
+			"xpos": "A",
+			"upos": "B"
+		},
+		"__replace": {
+			"xpos": "C",
+			"upos": "D"
+		}
 	}
-}
+]
 ```
-That means that every token with `A` XPOS occurring in the text will be modified with given property-value pairs.
+That means that every token with `A` XPOS and `B` UPOS occurring in the text will be modified with given property-value pairs.
 
 `MorhologyRecognizer` class described in `libs/morphology.py` supports this technique, but with some restrictions:
 1. Only `xpos` and `upos` properties of the token can be changed.
@@ -21,22 +27,100 @@ That means that every token with `A` XPOS occurring in the text will be modified
 # List for ukrainian
 Here the good list of priority for ukrainian. It will supply in the future.
 ```json
-{
-	"Q":{
-		"xpos": "Ccs",
-		"upos": "CCONJ"
+[
+	{
+		"__what": {
+			"xpos": "Q"
+		},
+		"__replace": {
+			"xpos": "Ccs",
+			"upos": "CCONJ"
+		}
 	},
-	"Y": {
-		"xpos": "Spsl",
-		"upos": "ADP"
+	{
+		"__what": {
+			"xpos": "Y"
+		},
+		"__replace": {
+			"xpos": "Spsl",
+			"upos": "ADP"
+		}
 	},
-	"Q": {
-		"xpos": "Spsl",
-		"upos": "ADP"
+	{
+		"__what": {
+			"xpos": "Q"
+		},
+		"__replace": {
+			"xpos": "Spsl",
+			"upos": "ADP"
+		}
+	},
+	{
+		"__what": {
+			"xpos": "Ncmpan"
+		},
+		"__replace": {
+			"xpos": "Vmen",
+			"upos": "VERB"
+		}
+	},
+	{
+		"__what": {
+			"xpos": "Ncmpan"
+		},
+		"__replace": {
+			"xpos": "Vmpn",
+			"upos": "VERB"
+		}
+	},
+	{
+		"__what": {
+			"xpos": "Nc-piy"
+		},
+		"__replace": {
+			"xpos": "Ncmpin",
+			"upos": "NOUN"
+		}
+	},
+	{
+		"__what": {
+			"xpos": "Spsi"
+		},
+		"__replace": {
+			"xpos": "Spsa",
+			"upos": "ADP"
+		}
+	},
+	{
+		"__what": {
+			"xpos": "Pd--m-sga"
+		},
+		"__replace": {
+			"upos": "Pd--nnsgn",
+			"xpos": "PRON"
+		}
+	},
+	{
+		"__what": {
+			"xpos": "Ncmpan"
+		},
+		"__replace": {
+			"upos": "Vmpn",
+			"xpos": "VERB"
+		}
+	},
+	{
+		"__what": {
+			"xpos": "Ncmsan"
+		},
+		"__replace": {
+			"upos": "Ncmsgn",
+			"xpos": "NOUN"
+		}
 	}
-}
+]
 ```
-Explanation of why it works so:
+Here's explanation on some tags:
 
 | Change this | To this | Examples (list) | Description |
 | --- | --- | --- | --- |
