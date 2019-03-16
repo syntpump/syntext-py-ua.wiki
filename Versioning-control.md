@@ -32,3 +32,23 @@ for doc in A:
 
 ## Partial overwriting collections
 This works just like overwriting, but with using some method to create merged document from `A[...]` and `B[...]`. For example, we can use some priority coefficient to select fields from more important document. **Add rectifications here in case you have any ideas.**
+
+## Merging collections
+Here user can set a scenario for each type to deal with. For example:
+
+| Type | Type in BSON | Available actions |
+| --- | --- | --- |
+| String | `string` | Concatenate or inline function `str f(str a, str b)` |
+| Dictionary | `object` | Update common keys, merge keys or inline function `dict f(dict a, dict b)` |
+| Numbers | `double`, `bool`, `int`, `long` | Calculate by inline function given as `int f(int a, int b)` + bultin `average` and binary functions |
+| Arrays | `array` | Calculate by inline function returning some value or new array; if the new function just returns some value, it should have the same type as the items of merging arrays (for example, `int[] A` and `int[] B` becomes `int merged`); concatenate arrays |
+| Timestamp | `timestamp` | Calculate by inline function `int f(int a, int b)` or replace with the current timestamp |
+
+Furthermore, some other actions for each type must be available:
+
+| Name | Draft function name | Description |
+| --- | --- | --- |
+| Prefer original data | `preferA(a, b)` | Skip data where it needs to be overwritten |
+| Prefer merging data | `preferB(a, b)` | Always overwrite data |
+| Replace with new | `replaceWith(what)` | Replace data with `what` parameter in case of conflicts |
+| Delete conflicts | `returnNothing()` | Delete common keys |
