@@ -20,7 +20,17 @@ These POSes can be united to some low-level grammar categories. For example, "х
 # Middle-level grammar categories
 Middle-level categories are those which can produce basic low-level ones. Here's the list of them and some suggestions for their structure.
 
-| Name | Code | Ukrainian name | Structure
+| Name | Code | Ukrainian name | Structure |
 | --- | --- | --- | --- |
 | Entity group | `ENT` | Група сутності | Includes the subject and its modifiers. |
 | Verbial group | `ACT` | Група дієслова | Includes entity group and actions it's performing. |
+
+# High-level grammar categories
+Every sentence might be splited to subsentences. These are "high-level entities". Here's the list of possible entities.
+
+| Name | Code | Ukrainian name | Description
+| --- | --- | --- | --- |
+| Sentence | `S` | Речення | The most general entity, which represents the sentence itself. |
+| Transgressive sentence | `TRG` | Дієприслівниковий зворот | Represents sentence with word related to some transgressive. |
+| Participle sentence | `PTS` | Дієприкметниковий зворот | Represents sentence with word related to some participle. |
+| Composite subsentence | `CMS` | Складнопідрядне речення | Subsentence, which insert additional info to parent sentence. In english it's "which" clauses. |
