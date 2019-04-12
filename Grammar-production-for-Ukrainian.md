@@ -1,6 +1,4 @@
-# Grammar production for Ukrainian
-
-## Low-level grammar categories
+# Low-level grammar categories
 
 | Name | Ukrainian name | Description |
 | --- | --- | --- |
