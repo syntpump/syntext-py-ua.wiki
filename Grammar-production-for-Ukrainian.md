@@ -1,5 +1,5 @@
 # Low-level grammar categories
-The leaves of the generated syntactic tree will defines parts of speech of word. So that first level will always look like this:
+The leaves of the generated syntactic tree will define parts of speech of a word. So that first level will always look like this:
 ```
 Tom <- Noun
 saw <- Verb
@@ -12,8 +12,8 @@ These POSes can be united to some low-level grammar categories. For example, "х
 | Name | Code | Ukrainian name | Description |
 | --- | --- | --- | --- |
 | Subject | `SBJ` | Підмет | Defines the entity, which is performing some action or have some property. |
-| Predicate | `PRD` | Присудок | The word which defines the action of subject (and sometimes its property). |
-| Modifier | `MDF` | Означення | Assign some property to subject (usually expressed with adjective). |
+| Predicate | `PRD` | Присудок | The word which defines the action of the subject (and sometimes its property). |
+| Modifier | `MDF` | Означення | Assign some property to subject (usually expressed with an adjective). |
 | Adverbial | `ADV` | Обставина | Represents conditions of existing or performing of smth. |
 | Object | `OBJ` | Додаток | Defines the entity that is acted upon by the subject. |
 
@@ -26,7 +26,7 @@ Middle-level categories are those which can produce basic low-level ones. Here's
 | Verbial group | `ACT` | Група дієслова | Includes entity group and actions it's performing. |
 
 # High-level grammar categories
-Every sentence might be splited to subsentences. These are "high-level entities". Here's the list of possible entities.
+Every sentence might be split to subsentences. These are "high-level entities". Here's the list of possible entities.
 
 | Name | Code | Ukrainian name | Description
 | --- | --- | --- | --- |
