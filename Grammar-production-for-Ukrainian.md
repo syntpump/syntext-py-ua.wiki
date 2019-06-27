@@ -7,7 +7,7 @@ The leaves of the generated syntactic tree will define parts of speech of a word
 гарну <- Adjective
 дівчину <- Noun
 ```
-These POSes can be united to some low-level grammar categories. For example, "неймовірно гарний" phrase consists of two words but still functions as a description of a certain noun, so it can be considered as the modifier. Here's the full list of such categories.
+These POSes can be united to some low-level grammar categories. For example, "неймовірно гарна" phrase consists of two words but still functions as a description of a noun "дівчина", so it can be considered as the modifier. Here's the full list of such categories.
 
 | Name | Code | Ukrainian name | Description |
 | --- | --- | --- | --- |
