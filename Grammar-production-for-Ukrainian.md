@@ -31,6 +31,6 @@ Every sentence might be split to subsentences. These are "high-level entities". 
 | Name | Code | Ukrainian name | Description
 | --- | --- | --- | --- |
 | Sentence | `S` | Речення | The most general entity, which represents the sentence itself. |
-| Transgressive sentence | `TRG` | Дієприслівниковий зворот | Represents sentence with word related to some transgressive. |
-| Participle sentence | `PTS` | Дієприкметниковий зворот | Represents sentence with word related to some participle. |
-| Composite subsentence | `CMS` | Складнопідрядне речення | Subsentence, which insert additional info to parent sentence. In english it's "which" clauses. |
+| Compound sentence w/ conjunctions | `CQS` | Складносурядне речення | A compound sentence, which consists of two or more independent simple sentences connected by conjunctions. |
+| Complex sentence | `SBS` | Складнопідрядне речення | A complex sentence, which consists of a main and subordinate clause. |
+| Compound sentence w/  no conjunctions  | `NCS` | Безсполучникове речення | A compound sentence, which consists of two or more independent simple sentences without any conjunctions. |
